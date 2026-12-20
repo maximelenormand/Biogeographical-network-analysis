@@ -1,5 +1,9 @@
 # Biogeographical network analysis of plant species distribution in the Mediterranean region
 
+## R package
+
+The methods used in this study are now available in the R package [bioregion](https://biorgeo.github.io/bioregion/).
+
 ## Description
 
 The purpose of this work was to develop several tools and metrics to identify 
