@@ -2,7 +2,8 @@
 
 ## R package
 
-The methods used in this study are now available in the R package [bioregion](https://biorgeo.github.io/bioregion/).
+We recently developed an [R package](https://bioRgeo.github.io/bioregion/) to 
+facilitate the use of this function (and more) with R. 
 
 ## Description
 
@@ -60,14 +61,9 @@ the material (R scripts, Rdata and www data folder) needed to run
 If you use this code, please cite the following reference:
 
 [1] Lenormand *et al.* (2019) [Biogeographical network analysis of plant species distribution in the Mediterranean region.](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.4718)
-*Ecology & Evolution* 9, 237-250.
+*Ecology & Evolution* 9, 237-250. [[arXiv](https://arxiv.org/abs/1803.05275)]
 
 If you need help, find a bug, want to give me advice or feedback, please contact me!
-
-## R package
-
-We recently developed an [R package](https://bioRgeo.github.io/bioregion/) to 
-facilitate the use of this function (and more) with R. 
 
 ## Software Heritage
 
