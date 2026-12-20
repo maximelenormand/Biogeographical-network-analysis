@@ -65,14 +65,9 @@ If you need help, find a bug, want to give me advice or feedback, please contact
 We recently developed an [R package](https://bioRgeo.github.io/bioregion/) to 
 facilitate the use of this function (and more) with R. 
 
-## Repository mirrors
+## Software Heritage
 
-This repository is mirrored on both GitLab and GitHub. You can access it via the following links:
-
-- **GitLab**: [https://gitlab.com/maximelenormand/Biogeographical-network-analysis](https://gitlab.com/maximelenormand/Biogeographical-network-analysis)  
-- **GitHub**: [https://github.com/maximelenormand/Biogeographical-network-analysis](https://github.com/maximelenormand/Biogeographical-network-analysis)  
-
-The repository is archived in Software Heritage:
+This repository is archived on Software Heritage:
 
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/maximelenormand/Biogeographical-network-analysis/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/maximelenormand/Biogeographical-network-analysis)
 
