@@ -3,7 +3,7 @@
 ## R package
 
 We recently developed an [R package](https://bioRgeo.github.io/bioregion/) to 
-facilitate the use of this function (and more) with R. 
+facilitate the use of this function (and more). 
 
 ## Description
 
